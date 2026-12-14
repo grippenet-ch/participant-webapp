@@ -1,3 +1,9 @@
+### 11/12/2026 – Hausse des infections respiratoires
+
+Vous trouverez de plus amples informations sur les moyens de vous protéger contre les infections respiratoires sur le [site de l'OFSP](https://www.bag.admin.ch/fr/infections-des-voies-respiratoires-voici-comment-nous-proteger) et sur [impfen-schweiz.ch](https://www.impfen-schweiz.ch/). Les informations sur la situation épidémiologique en Suisse sont disponibles sur [www.idd.bag.admin.ch](https://www.idd.bag.admin.ch/).
+
+Partagez Grippenet autour de vous pour augmenter le nombre de participants. Pour toute question ou remarque, n'hésitez pas à [nous contacter](mailto:support@grippenet.ch). Merci de votre engagement.
+
 ### 07/01/2026 – Augmentation des infections respiratoires
 
 La Suisse connaît actuellement une vague de grippe. Outre l’influenza, le virus respiratoire syncytial (VRS) circule également de manière importante. En revanche, le SARS-CoV-2 est actuellement détecté moins fréquemment.

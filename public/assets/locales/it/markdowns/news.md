@@ -1,3 +1,9 @@
+### 11/12/2026 – Aumento delle infezioni delle vie respiratorie
+
+Ulteriori informazioni su come proteggersi dalle infezioni delle vie respiratorie sono disponibili sul [sito dell'UFSP](https://www.bag.admin.ch/it/cosi-ci-proteggiamo-dalle-infezioni-delle-vie-respiratorie) e su [impfen-schweiz.ch](https://www.impfen-schweiz.ch/). Le informazioni sulla situazione epidemiologica in Svizzera sono consultabili all'indirizzo [www.idd.bag.admin.ch](https://www.idd.bag.admin.ch/).
+
+Condivida Grippenet per aumentare il numero di partecipanti. Per domande o osservazioni, non esiti a [contattarci](mailto:support@grippenet.ch). Grazie per il Suo impegno.
+
 ### 07/01/2026 – Aumento delle infezioni delle vie respiratorie
 
 In Svizzera è attualmente in corso un’ondata influenzale. Oltre all’influenza, anche il virus respiratorio sinciziale (RSV) circola in modo significativo. Il SARS-CoV-2, invece, è attualmente rilevato meno frequentemente.

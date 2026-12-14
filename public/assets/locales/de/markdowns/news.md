@@ -1,3 +1,9 @@
+### 11/12/2026 – Anstieg von Atemwegsinfektionen
+
+Weitere Informationen dazu, wie Sie sich vor Atemwegsinfektionen schützen können, finden Sie auf der [Website des BAG](https://www.bag.admin.ch/de/so-schuetzen-wir-uns-vor-atemwegsinfektionen) und auf [impfen-schweiz.ch](https://www.impfen-schweiz.ch/). Informationen zur epidemiologischen Lage in der Schweiz finden Sie unter [www.idd.bag.admin.ch](https://www.idd.bag.admin.ch/).
+
+Empfehlen Sie Grippenet weiter, um die Teilnehmerzahl zu erhöhen. Bei Fragen oder Anmerkungen [kontaktieren Sie uns](mailto:support@grippenet.ch) gerne. Vielen Dank für Ihr Engagement.
+
 ### 07/01/2026 – Anstieg von Atemwegsinfektionen
 In der Schweiz befinden wir uns derzeit in einer Grippewelle. Neben Influenza zirkuliert auch das Respiratorische Synzytialvirus (RSV) stark. SARS-CoV-2 hingegen wird aktuell weniger häufig nachgewiesen.
 

@@ -1,3 +1,9 @@
+### 11/12/2026 – Increase in respiratory infections
+
+For more information on how to protect yourself against respiratory infections, please visit the [FOPH website](https://www.bag.admin.ch/en/protect-yourself-and-others-from-respiratory-infections) and [impfen-schweiz.ch](https://www.impfen-schweiz.ch/). Information on the epidemiological situation in Switzerland is available at [www.idd.bag.admin.ch](https://www.idd.bag.admin.ch/).
+
+Please share Grippenet to help increase participation. If you have any questions or comments, feel free to [contact us](mailto:support@grippenet.ch). Thank you for your support.
+
 ### 07/01/2026 – Further increase in respiratory infections.
 
 Switzerland is currently experiencing a flu epidemic. In addition to influenza, the respiratory syncytial virus (RSV) is also circulating widely. Conversely, SARS-CoV-2 is currently being detected less frequently.
